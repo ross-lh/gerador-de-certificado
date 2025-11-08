@@ -1,0 +1,24 @@
+.custom-card {
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.certificado-text {
+  gap: 2px;
+  display: flex;
+  flex-direction: column;
+}
+
+.nome-aluno {
+  color: #1A2856;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.small-date {
+  color: #64748B;
+  font-size: 12px;
+  line-height: 16px;
+}

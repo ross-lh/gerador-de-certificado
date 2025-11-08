@@ -1,1 +1,29 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: "Inter", sans-serif !important;
+  font-optical-sizing: auto !important;
+}
+
+.content-titles {
+  height: 60px;
+  text-align: center;
+  margin-bottom: 32px;
+  gap: 4px;
+}
+
+.page-title {
+  color: #1A2856;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 0;
+  margin-bottom: 4px;
+}
+
+.page-subtitle {
+  color: #64748B;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0;
+}

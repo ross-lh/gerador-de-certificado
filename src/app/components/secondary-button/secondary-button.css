@@ -1,0 +1,27 @@
+.secondary-button {
+  height: 40px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #fff;
+  background: #1A2856;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.secondary-button:hover {
+  opacity: 90%;
+}
+
+.secondary-button:disabled {
+  opacity: 50%;
+}
+
+.secondary-button i {
+  font-size: 20px;
+}
